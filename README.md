@@ -1,8 +1,4 @@
-
-
-
-
-
+<img width="1440" height="828" alt="Ảnh màn hình 2026-11-27 lúc 15 28 36" src="https://github.com/user-attachments/assets/d93539d2-7174-4e76-b13e-ab992a744cfe" />
 
 
 # 島根紹介Webサイト
